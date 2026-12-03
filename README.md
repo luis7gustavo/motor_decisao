@@ -1,102 +1,67 @@
 # Sillo
 
-![Logo do Sillo](docs/assets/sillo-logo.png)
+**Sillo ajuda revendedores a decidir o que vale a pena comprar para revender.** O sistema cruza preços de fornecedores com ofertas e históricos de mercado, estima a margem depois dos custos e mostra quais evidências sustentam a recomendação. O resultado é uma lista de produtos priorizada para análise humana, não uma ordem de compra.
 
-Projeto de inteligência para decisões de compra. Este repositório contém o **motor de compra para revenda**: reúne dados de mercado e catálogos de fornecedores, estima margem e confiança e encaminha oportunidades para decisão humana.
+## Que problema o Sillo resolve?
 
-Os resultados do motor são `comprar_teste`, `revisar` ou `ignorar`. `comprar_teste` indica um candidato para análise, não uma compra automática. O código desta versão não inclui o fluxo de compras públicas pelo PNCP.
+Um produto anunciado por R$ 200 pode parecer uma boa compra a R$ 120. Mas o anúncio pode ser de outra versão, incluir acessórios que o fornecedor não vende ou estar desatualizado. Além disso, o preço anunciado não é o que sobra depois das taxas e do frete. A ideia do Sillo é juntar essas informações antes de comprometer dinheiro com estoque.
 
-## Comece por aqui
+A versão deste repositório é voltada à **compra para revenda**. Ela não executa compras automáticas nem inclui o fluxo de licitações do PNCP.
 
-| Quero… | Onde encontrar |
+## Como o motor chega à recomendação
+
+1. **Coleta as referências.** Importa catálogos de fornecedores e reúne ofertas, preços e sinais de mercado das fontes configuradas. Os registros originais e o estado de cada execução ficam disponíveis para consulta.
+2. **Procura produtos comparáveis.** Padroniza textos e preços e compara o item do fornecedor com as referências. Quando o nome é parecido, mas o modelo ou a variante não bate, a confiança da comparação cai.
+3. **Estima margem e demanda.** Usa preços de referências qualificadas para estimar o preço de revenda. Desconta o custo do fornecedor e os percentuais configurados para despesas, como taxas e frete. Sinais como diversidade de fontes, avaliações e vendas informadas ajudam a estimar demanda quando estão disponíveis. Esses sinais não são garantia de venda.
+4. **Aplica critérios de risco e guarda a decisão.** A heurística combina margem, evidência, confiança da comparação e alertas de risco. Cada rodada guarda a recomendação e os dados usados para que o resultado possa ser revisado depois.
+
+### O que significa cada resultado?
+
+| Resultado | Como usar |
 | --- | --- |
-| Entender o produto e a identidade Sillo | [Documentação do produto](docs/sillo_documentacao.md) · [Versão visual](docs/sillo_documentacao.html) |
-| Entender os componentes e o fluxo de dados | [Arquitetura técnica](docs/arquitetura_tecnica.md) |
-| Instalar, operar ou importar e exportar dados | [Guia de operação local](docs/uso_local_e_importacao.md) |
-| Configurar ou analisar as rotinas de coleta | [Documentação da Coleta V2](docs/collection_v2/README.md) · [OAuth do Mercado Livre](docs/mercado_livre_ngrok.md) |
-| Registrar ou revisar uma decisão | [Fila de revisão](docs/fila_revisao.md) |
-| Montar a análise no Power BI | [Guia do Power BI](docs/power_bi_dashboard.md) |
-| Restaurar o ambiente | [Guia de restauração](docs/RESTAURACAO_POS_FORMATACAO.md) · [Inventário de referência de setembro de 2026](docs/AMBIENTE_PRE_FORMATACAO_20260926.md) |
+| `comprar_teste` | Candidato para avaliar um lote pequeno. Confirme o modelo exato, o estoque e o custo real antes de comprar. |
+| `revisar` | Há potencial, mas uma informação precisa ser verificada. A fila de revisão permite registrar a decisão e o motivo. |
+| `ignorar` | A oportunidade não atende aos critérios com os dados disponíveis. Pode voltar à análise quando surgirem novas evidências. |
 
-## Executar localmente
+**Exemplo ilustrativo:** se o preço de revenda estimado é R$ 200, o fornecedor cobra R$ 120 e as despesas estimadas somam R$ 30, sobram R$ 50 por unidade, uma margem estimada de 25%. Se os anúncios forem de um modelo diferente, essa conta não basta para recomendar a compra. Quando falta um preço de mercado comparável, o motor sinaliza o problema em vez de tratar o preço como zero.
 
-Na raiz da sua cópia do repositório, com Docker Compose e as variáveis locais configuradas conforme o [guia de operação](docs/uso_local_e_importacao.md):
+## Como os dados são organizados
+
+| Camada | O que guarda |
+| --- | --- |
+| **Bronze** | Dados próximos da fonte: catálogos, ofertas, preços e respostas originais quando disponíveis. |
+| **Silver** | Registros normalizados, com nomes, preços e chaves de produto mais fáceis de comparar. |
+| **Gold** | Oportunidades, estimativas, recomendações, fatores de risco e histórico das rodadas do motor. |
+| **Controle e revisão** | Estado das execuções, verificações de qualidade e decisões humanas. Uma revisão não apaga a recomendação original. |
+
+O núcleo usa **Python, FastAPI e PostgreSQL**. O Docker Compose organiza os serviços locais; o Prefect ajuda a agendar e acompanhar coletas; e o Alembic registra as migrações. A consulta pode ser feita pela API, pela fila de revisão ou por exportações para o Power BI.
+
+## Primeira execução
+
+Com Docker Desktop e PowerShell, abra a raiz do repositório. Configure o `.env` conforme o [guia de operação local](docs/uso_local_e_importacao.md) e suba os serviços:
 
 ```powershell
 docker compose --profile control up -d --build
 Invoke-RestMethod http://127.0.0.1:8010/health
 ```
 
-- API: `http://127.0.0.1:8010`
-- Fila de revisão: `http://127.0.0.1:8010/review`
-- Prefect: `http://127.0.0.1:4200`
+- **Ver as fontes configuradas:** `docker compose exec -T api python sillo.py collect list --all`.
+- **Consultar o resumo do motor:** `Invoke-RestMethod http://127.0.0.1:8010/decision-engine/summary`.
+- **Abrir a fila de revisão:** `http://127.0.0.1:8010/review`. Em um banco novo, aplique as migrações conforme o guia.
+- **Acompanhar o Prefect:** `http://127.0.0.1:4200`.
 
-A inicialização sobe o perfil de controle. Para habilitar fontes, executar coletas, importar catálogos ou rodar o motor, consulte primeiro os requisitos e os comandos no [guia de operação](docs/uso_local_e_importacao.md). Não versione `.env`, tokens, logs, dumps ou dados sensíveis.
+Com o banco vazio, primeiro importe um catálogo e carregue referências de mercado. O [guia de operação](docs/uso_local_e_importacao.md) mostra como preparar os dados e executar o motor. Algumas fontes exigem autenticação ou podem estar indisponíveis. Não versione `.env`, tokens, dumps nem dados sensíveis.
 
-## Como o código está organizado
+## Onde está cada parte
 
-- `app/`: API FastAPI e operação.
-- `pipelines/`, `features/`, `entity_resolution/`, `ml/` e `optimizer/`: ingestão, transformação e componentes analíticos.
-- `alembic/`, `docker/` e `config/`: migrações, infraestrutura local e configuração.
-- `scripts/` e `sillo.py`: utilitários e interface de linha de comando.
-- `docs/` e `tests/`: documentação e testes.
+| Caminho | Responsabilidade |
+| --- | --- |
+| `pipelines/collection/` | Configuração e execução das rotinas de coleta. |
+| `pipelines/decision_engine/` | Comparação de produtos, pontuação e recomendações. |
+| `app/` | API e operação local, incluindo a fila de revisão. |
+| `alembic/`, `scripts/`, `sillo.py` | Migrações, tarefas operacionais e interface de linha de comando. |
+| `docs/`, `tests/` | Documentação e testes automatizados. |
 
-O fluxo usa as camadas Bronze (dados brutos), Silver (normalização) e Gold (oportunidades e histórico). A fila de revisão registra decisões humanas sem substituir a recomendação original.
+**Leituras complementares:** [visão do produto](docs/sillo_documentacao.md), [arquitetura técnica](docs/arquitetura_tecnica.md), [Coleta V2](docs/collection_v2/README.md), [fila de revisão](docs/fila_revisao.md), [Power BI](docs/power_bi_dashboard.md) e [restauração do ambiente](docs/RESTAURACAO_POS_FORMATACAO.md).
 
-## Referências de desenvolvimento
-
-Os números e estados abaixo são recortes históricos, não um painel da operação atual. Consulte também o [relatório das mudanças da Coleta V2](docs/Relatorio_Mudancas_Coleta_SILLO_2026-08-14.docx).
-
-<details>
-<summary>Resultados registrados em maio e agosto de 2026</summary>
-
-### Motor heurístico
-
-Referência histórica de 26/05/2026:
-
-| Indicador | Valor |
-| --- | ---: |
-| Produtos pontuados no Gold | 5.139 |
-| `comprar_teste` | 2 |
-| `revisar` | 34 |
-| `ignorar` | 5.103 |
-| Versao do motor | `heuristic_v2_confidence_guard` |
-
-Tabelas principais:
-
-| Tabela | Linhas |
-| --- | ---: |
-| `bronze.market_web_listings_raw` | 14.516 |
-| `bronze.price_history_raw` | 3.459 |
-| `bronze.supplier_products_raw` | 7.527 |
-| `silver.supplier_products_normalized` | 7.527 |
-| `gold.decision_opportunities` | 5.139 |
-| `gold.decision_opportunity_snapshots` | 12.661 |
-
-Fornecedores carregados:
-
-| Fornecedor | Registros Bronze |
-| --- | ---: |
-| MegaMix | 4.720 |
-| Mirao | 2.807 |
-
-### Coleta V2
-
-Validado em 2026-08-14:
-
-| Fonte | Agendamento | Situação no snapshot |
-| --- | --- | --- |
-| Amazon | ativo | HTTP adaptativo, canario e coleta completa |
-| Kabum | ativo | HTTP adaptativo, 420 itens na validacao de referencia |
-| Cia Informatica | ativo | catalogo publico com canario |
-| Grupo Tek | ativo | catalogo publico com canario |
-| Mirao | ativo | catalogo de fornecedor; itens sem preco valido sao contabilizados e nao persistidos |
-| Mercado Livre | pausado | requer credenciais OAuth completas; renovacao automatica implementada |
-| Terabyte | pausado | acesso publico classificado como bloqueado |
-| Buscape e Zoom | pausado | fontes sem acesso publico estavel; nenhum bloqueio e contornado |
-
-Nessa versão, a plataforma usava Prefect para agendamento, retries e observabilidade; Crawlee para
-fila, politicas de requisicao e coleta; e contratos tipados para impedir que uma
-execucao inconsistente seja marcada como sucesso.
-
-</details>
+Como referência histórica, a rodada documentada em maio de 2026 avaliou **5.139 produtos**, dos quais **2** foram marcados como `comprar_teste`, **34** como `revisar` e **5.103** como `ignorar`. Esses números descrevem aquela execução, não a cobertura ou o desempenho comercial atual.
