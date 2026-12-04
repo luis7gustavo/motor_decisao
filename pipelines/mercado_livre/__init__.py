@@ -1,2 +1,0 @@
-"""Mercado Livre ingestion package."""
-

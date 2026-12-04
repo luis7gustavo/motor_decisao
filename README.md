@@ -1,67 +1,41 @@
-# Sillo
+# Sillo | Inteligência para compras públicas
 
-**Sillo ajuda revendedores a decidir o que vale a pena comprar para revender.** O sistema cruza preços de fornecedores com ofertas e históricos de mercado, estima a margem depois dos custos e mostra quais evidências sustentam a recomendação. O resultado é uma lista de produtos priorizada para análise humana, não uma ordem de compra.
+O Sillo ajuda pequenos fornecedores a decidir quais licitações vale a pena analisar antes de cotar. Ele reúne dados do Portal Nacional de Contratações Públicas (PNCP), explica de onde vêm as referências e separa o que é observado, simulado ou ainda não confirmado.
 
-## Que problema o Sillo resolve?
+**Entrega P2 · Projeto Integrador II.** Aplicação de apoio à decisão humana. Não envia propostas, não confirma abertura ao vivo e não garante custo, margem ou viabilidade.
 
-Um produto anunciado por R$ 200 pode parecer uma boa compra a R$ 120. Mas o anúncio pode ser de outra versão, incluir acessórios que o fornecedor não vende ou estar desatualizado. Além disso, o preço anunciado não é o que sobra depois das taxas e do frete. A ideia do Sillo é juntar essas informações antes de comprometer dinheiro com estoque.
+## Rodar a demonstração
 
-A versão deste repositório é voltada à **compra para revenda**. Ela não executa compras automáticas nem inclui o fluxo de licitações do PNCP.
+Com Python 3.12 ou 3.13, execute na raiz do repositório. Se for baixar o código por Git, `git clone --depth 1 https://github.com/luis7gustavo/motor_decisao.git` evita baixar o histórico antigo.
 
-## Como o motor chega à recomendação
-
-1. **Coleta as referências.** Importa catálogos de fornecedores e reúne ofertas, preços e sinais de mercado das fontes configuradas. Os registros originais e o estado de cada execução ficam disponíveis para consulta.
-2. **Procura produtos comparáveis.** Padroniza textos e preços e compara o item do fornecedor com as referências. Quando o nome é parecido, mas o modelo ou a variante não bate, a confiança da comparação cai.
-3. **Estima margem e demanda.** Usa preços de referências qualificadas para estimar o preço de revenda. Desconta o custo do fornecedor e os percentuais configurados para despesas, como taxas e frete. Sinais como diversidade de fontes, avaliações e vendas informadas ajudam a estimar demanda quando estão disponíveis. Esses sinais não são garantia de venda.
-4. **Aplica critérios de risco e guarda a decisão.** A heurística combina margem, evidência, confiança da comparação e alertas de risco. Cada rodada guarda a recomendação e os dados usados para que o resultado possa ser revisado depois.
-
-### O que significa cada resultado?
-
-| Resultado | Como usar |
-| --- | --- |
-| `comprar_teste` | Candidato para avaliar um lote pequeno. Confirme o modelo exato, o estoque e o custo real antes de comprar. |
-| `revisar` | Há potencial, mas uma informação precisa ser verificada. A fila de revisão permite registrar a decisão e o motivo. |
-| `ignorar` | A oportunidade não atende aos critérios com os dados disponíveis. Pode voltar à análise quando surgirem novas evidências. |
-
-**Exemplo ilustrativo:** se o preço de revenda estimado é R$ 200, o fornecedor cobra R$ 120 e as despesas estimadas somam R$ 30, sobram R$ 50 por unidade, uma margem estimada de 25%. Se os anúncios forem de um modelo diferente, essa conta não basta para recomendar a compra. Quando falta um preço de mercado comparável, o motor sinaliza o problema em vez de tratar o preço como zero.
-
-## Como os dados são organizados
-
-| Camada | O que guarda |
-| --- | --- |
-| **Bronze** | Dados próximos da fonte: catálogos, ofertas, preços e respostas originais quando disponíveis. |
-| **Silver** | Registros normalizados, com nomes, preços e chaves de produto mais fáceis de comparar. |
-| **Gold** | Oportunidades, estimativas, recomendações, fatores de risco e histórico das rodadas do motor. |
-| **Controle e revisão** | Estado das execuções, verificações de qualidade e decisões humanas. Uma revisão não apaga a recomendação original. |
-
-O núcleo usa **Python, FastAPI e PostgreSQL**. O Docker Compose organiza os serviços locais; o Prefect ajuda a agendar e acompanhar coletas; e o Alembic registra as migrações. A consulta pode ser feita pela API, pela fila de revisão ou por exportações para o Power BI.
-
-## Primeira execução
-
-Com Docker Desktop e PowerShell, abra a raiz do repositório. Configure o `.env` conforme o [guia de operação local](docs/uso_local_e_importacao.md) e suba os serviços:
-
-```powershell
-docker compose --profile control up -d --build
-Invoke-RestMethod http://127.0.0.1:8010/health
+```text
+python -m pip install -r app/requirements.txt
+python app/preparar_amostra.py --saida dados-demo
+python app/painel.py --db dados-demo/atender_real.duckdb --evidencias demo/fichas-ti.json
 ```
 
-- **Ver as fontes configuradas:** `docker compose exec -T api python sillo.py collect list --all`.
-- **Consultar o resumo do motor:** `Invoke-RestMethod http://127.0.0.1:8010/decision-engine/summary`.
-- **Abrir a fila de revisão:** `http://127.0.0.1:8010/review`. Em um banco novo, aplique as migrações conforme o guia.
-- **Acompanhar o Prefect:** `http://127.0.0.1:4200`.
+Abra [a Vitrine local](http://127.0.0.1:8781/vitrine). A amostra pública gera os bancos no seu computador: **3 contratações na triagem, 70 itens no Atender Real, 79 itens na busca, 10 fichas de evidências e 1 resultado histórico**. As telas funcionam sem internet depois da instalação; links para os PDFs e o PNCP precisam de conexão. A amostra não contém o catálogo comercial, o acervo integral nem os vetores do piloto. Para a base maior e o catálogo autorizado, siga o [guia de reprodução](app/README.md).
 
-Com o banco vazio, primeiro importe um catálogo e carregue referências de mercado. O [guia de operação](docs/uso_local_e_importacao.md) mostra como preparar os dados e executar o motor. Algumas fontes exigem autenticação ou podem estar indisponíveis. Não versione `.env`, tokens, dumps nem dados sensíveis.
+## O que está nesta entrega
 
-## Onde está cada parte
+| Parte | O que faz |
+|---|---|
+| **Vitrine** | Mostra três casos: mouse com comparáveis, notebook com orçamento sigiloso e mouse com homologação. |
+| **Atender Real** | Organiza a triagem, mostra a qualidade da evidência, as referências de preço e a próxima ação. Os cálculos já vêm preenchidos. |
+| **Simulador Histórico** | Usa quantidade e valor homologados para simular receita e tetos. Não determina o custo do vencedor nem comprova pagamento. |
+| **Piloto de compra** | Compara preços de catálogo com o teto, caso a equipe carregue um catálogo autorizado. Catálogo não é cotação válida. |
+| **Explorar acervo** | Busca por item, fonte, órgão ou publicação. Permite abrir a descrição, a origem e, quando há vínculo exato, a ficha de evidências. |
+| **Fichas de evidências** | Extraem campos conferidos em PDFs oficiais, com trecho, página, fonte e indicação do que não foi confirmado. Não são verificação de vigência. |
+| **Laboratório de ML** | Compara busca textual com a busca híbrida em notebooks, monitores, mouses e teclados. É opcional e ainda depende de revisão humana de relevância. |
+| **Coleta incremental** | Prova de conceito separada que lê metadados de atualizações do PNCP. Ainda não atualiza o painel automaticamente. |
 
-| Caminho | Responsabilidade |
-| --- | --- |
-| `pipelines/collection/` | Configuração e execução das rotinas de coleta. |
-| `pipelines/decision_engine/` | Comparação de produtos, pontuação e recomendações. |
-| `app/` | API e operação local, incluindo a fila de revisão. |
-| `alembic/`, `scripts/`, `sillo.py` | Migrações, tarefas operacionais e interface de linha de comando. |
-| `docs/`, `tests/` | Documentação e testes automatizados. |
+O acervo do ambiente da equipe é maior que a amostra pública: a base do Atender Real cobre 44.597 contratações; o histórico reúne 20.436 sequências por contratação e item; e o índice multifonte tem 3.678.263 registros de itens com descrição. A base normalizada soma 9.615.415 registros de diferentes tipos, **não** 9.615.415 licitações. Valores de fontes externas não alimentam as simulações financeiras.
 
-**Leituras complementares:** [visão do produto](docs/sillo_documentacao.md), [arquitetura técnica](docs/arquitetura_tecnica.md), [Coleta V2](docs/collection_v2/README.md), [fila de revisão](docs/fila_revisao.md), [Power BI](docs/power_bi_dashboard.md) e [restauração do ambiente](docs/RESTAURACAO_POS_FORMATACAO.md).
+## Documentação da apresentação
 
-Como referência histórica, a rodada documentada em maio de 2026 avaliou **5.139 produtos**, dos quais **2** foram marcados como `comprar_teste`, **34** como `revisar` e **5.103** como `ignorar`. Esses números descrevem aquela execução, não a cobertura ou o desempenho comercial atual.
+- [Roteiro da demonstração](app/DEMO-P2.md) e [escopo da entrega](docs/ENTREGA-P2.md)
+- [Apresentação acadêmica (PDF)](docs/Sillo_Apresentacao_P2.pdf) e [PowerPoint](docs/Sillo_Apresentacao_P2.pptx). Os slides descrevem a frente acadêmica de triagem; o roteiro deste repositório é para a demonstração do painel.
+- [Metodologia do Histórico](app/LEIA-HISTORICO.md) · [Acervo e evidências](app/LEIA-ACERVO.md) · [Laboratório de ML](app/LEIA-BUSCA-ML.md) · [Resultado do piloto de ML](app/RESULTADO-PILOTO-ML.md)
+- [Normalização multifonte](app/dados_multifonte/LEIA-ME.md) · [Coleta incremental do PNCP](app/coleta_pncp/LEIA-PNCP-INCREMENTAL.md)
+
+O projeto anterior de compra para revenda não integra a versão atual do Sillo. O código da entrega não inclui credenciais, bancos completos, catálogo comercial, PDFs integrais de editais ou arquivos locais da equipe.

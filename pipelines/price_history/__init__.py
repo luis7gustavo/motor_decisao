@@ -1,2 +1,0 @@
-"""Price history ingestion package."""
-

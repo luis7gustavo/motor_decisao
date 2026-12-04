@@ -1,0 +1,560 @@
+[
+  {
+    "identidade": "00509968000148-1-004207/2026",
+    "orgao_pncp": "TRIBUNAL SUPERIOR DO TRABALHO",
+    "objeto_snapshot": "Registro de preços para aquisição de notebooks com garantia e suporte técnico pelo período de 60 (sessenta) meses",
+    "portal": "https://pncp.gov.br/app/editais/00509968000148/2026/4207",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/00509968000148/compras/2026/4207/arquivos/1",
+      "doc": 1,
+      "titulo": "PE046-26 (205-2026).pdf",
+      "publicado": "2026-11-30T04:00:11",
+      "sha256": "d64823d769052d71c23ea4f9293ad30c39c0dd318e39277aa35ae64af21f74c9",
+      "n_paginas": 84
+    },
+    "consultado_em_utc": "2026-12-04T02:36:41.597978+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Aquisição de notebooks com garantia e suporte de 60 meses.",
+        "pagina_pdf": 1,
+        "trecho": "aquisição de notebooks",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/00509968000148/compras/2026/4207/arquivos/1#page=1"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Adjudicação por item.",
+        "pagina_pdf": 1,
+        "trecho": "Adjudicação por item",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/00509968000148/compras/2026/4207/arquivos/1#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "11/12/2026 às 11h30.",
+        "pagina_pdf": 1,
+        "trecho": "11/12/2026 às 11:30",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/00509968000148/compras/2026/4207/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Endereço a selecionar no Anexo II, conforme orientação do contratante.",
+        "pagina_pdf": 43,
+        "trecho": "endereço listado no Anexo II",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/00509968000148/compras/2026/4207/arquivos/1#page=43"
+      },
+      "prazo": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      },
+      "restricoes": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Garantia e suporte técnico mínimos de 60 meses.",
+        "pagina_pdf": 1,
+        "trecho": "mínimo de 60 (sessenta) meses",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/00509968000148/compras/2026/4207/arquivos/1#page=1"
+      }
+    }
+  },
+  {
+    "identidade": "45787678000102-1-000414/2026",
+    "orgao_pncp": "MUNICIPIO DE VALINHOS",
+    "objeto_snapshot": "KITS COMPLETO COMPUTADOR DESKTOP CORPORATIVO",
+    "portal": "https://pncp.gov.br/app/editais/45787678000102/2026/414",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/45787678000102/compras/2026/414/arquivos/1",
+      "doc": 1,
+      "titulo": "EDITAL",
+      "publicado": "2026-11-27T16:48:49",
+      "sha256": "5496dca0f0ea03178f6a5f89649376326b15bf330d1fabaff370f0d5ee764c7b",
+      "n_paginas": 46
+    },
+    "consultado_em_utc": "2026-12-04T02:36:46.163878+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Kit desktop; RAM de 8 GB DDR4 a 3.200 MHz.",
+        "pagina_pdf": 25,
+        "trecho": "8 GB, padrão DDR4",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/45787678000102/compras/2026/414/arquivos/1#page=25"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Menor preço global.",
+        "pagina_pdf": 1,
+        "trecho": "Menor preço global",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/45787678000102/compras/2026/414/arquivos/1#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "10/12/2026 às 09h00.",
+        "pagina_pdf": 1,
+        "trecho": "10/12/2026 às 09h00",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/45787678000102/compras/2026/414/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Um único prédio pertencente ou utilizado pela Prefeitura de Valinhos.",
+        "pagina_pdf": 28,
+        "trecho": "em um único endereço",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/45787678000102/compras/2026/414/arquivos/1#page=28"
+      },
+      "prazo": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Entrega em parcela única, em até 90 dias.",
+        "pagina_pdf": 28,
+        "trecho": "90 (noventa) dias",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/45787678000102/compras/2026/414/arquivos/1#page=28"
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "07954480000179-1-027772/2026",
+    "orgao_pncp": "ESTADO DO CEARA",
+    "objeto_snapshot": "Aquisição de 12.000 (doze mil) computadores com monitor para\natender a Rede Estaduais de Ensino, nas condições estabelecidas neste edital e seus anexos.",
+    "portal": "https://pncp.gov.br/app/editais/07954480000179/2026/27772",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/07954480000179/compras/2026/27772/arquivos/1",
+      "doc": 1,
+      "titulo": "PE20260043SEDUC.pdf",
+      "publicado": "2026-11-27T11:43:00",
+      "sha256": "1fdfe95a6f3ebb8f4e8d2f623bf1d9bc04b058321044e5a5b79634e4113b7ed8",
+      "n_paginas": 46
+    },
+    "consultado_em_utc": "2026-12-04T02:36:52.642679+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Computadores com memória mínima de 16 GB DDR5.",
+        "pagina_pdf": 20,
+        "trecho": "16GB tipo DDR-5",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/07954480000179/compras/2026/27772/arquivos/1#page=20"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Menor preço por item.",
+        "pagina_pdf": 1,
+        "trecho": "MENOR PREÇO POR ITEM",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/07954480000179/compras/2026/27772/arquivos/1#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Abertura e início de disputa em 14/12/2026 às 9h.",
+        "pagina_pdf": 2,
+        "trecho": "14/12/2026, às 9h",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/07954480000179/compras/2026/27772/arquivos/1#page=2"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Almoxarifado da Secretaria de Educação do Ceará, no Cambeba.",
+        "pagina_pdf": 26,
+        "trecho": "Secretaria de Educação do Ceará",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/07954480000179/compras/2026/27772/arquivos/1#page=26"
+      },
+      "prazo": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Primeira parcela em 90 dias após ordem de fornecimento. Não extrapolar às demais parcelas.",
+        "pagina_pdf": 27,
+        "trecho": "90 (noventa) dias",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/07954480000179/compras/2026/27772/arquivos/1#page=27"
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "23539463000121-1-000080/2026",
+    "orgao_pncp": "MUNICIPIO DE PIRAPORA",
+    "objeto_snapshot": "Aquisição de notebooks para atender à Secretaria Municipal de Educação e às unidades de ensino do município de Pirapora.",
+    "portal": "https://pncp.gov.br/app/editais/23539463000121/2026/80",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/23539463000121/compras/2026/80/arquivos/1",
+      "doc": 1,
+      "titulo": "Edital - Aquisicao de notebooks SEMED_ass.pdf",
+      "publicado": "2026-11-26T15:39:56",
+      "sha256": "4998e313de98cab67ba22b53b8752df9d0b1c78de6540426b7c381fdaee7b437",
+      "n_paginas": 61
+    },
+    "consultado_em_utc": "2026-12-04T02:36:56.575945+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Notebooks com mínimo de 8 GB de RAM e SSD de 256 GB ou superior.",
+        "pagina_pdf": 28,
+        "trecho": "SSD de 256 GB",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/23539463000121/compras/2026/80/arquivos/1#page=28"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "O termo de referência determina menor preço global, com remessa única.",
+        "pagina_pdf": 36,
+        "trecho": "MENOR PREÇO GLOBAL",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/23539463000121/compras/2026/80/arquivos/1#page=36"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "10/12/2026 às 08h30 (horário de Brasília).",
+        "pagina_pdf": 1,
+        "trecho": "10/12/2026 às 08h30min",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/23539463000121/compras/2026/80/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Secretaria Municipal de Educação de Pirapora/MG, Rua Januária, 548.",
+        "pagina_pdf": 30,
+        "trecho": "Rua Januária, 548",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/23539463000121/compras/2026/80/arquivos/1#page=30"
+      },
+      "prazo": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Entrega de 30 notebooks em remessa única, em até 15 dias após recebimento da ordem de fornecimento.",
+        "pagina_pdf": 30,
+        "trecho": "15 (quinze) dias",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/23539463000121/compras/2026/80/arquivos/1#page=30"
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "10764307000112-1-000321/2026",
+    "orgao_pncp": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DA BAHIA",
+    "objeto_snapshot": "Aquisição de Computador Tipo Servidor, nos termos, condições e exigências estabelecidas no edital e seus anexos.",
+    "portal": "https://pncp.gov.br/app/editais/10764307000112/2026/321",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/10764307000112/compras/2026/321/arquivos/1",
+      "doc": 1,
+      "titulo": "EDITAL158589_000003_2026_Assinado.pdf",
+      "publicado": "2026-11-26T04:00:11",
+      "sha256": "7991de8f798799d3f642fe4846eff76367972e766a5dcb537fa427cad763b4c3",
+      "n_paginas": 22
+    },
+    "consultado_em_utc": "2026-12-04T02:37:03.715608+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Computador tipo servidor. A configuração não foi confirmada neste PDF.",
+        "pagina_pdf": 1,
+        "trecho": "Computador Tipo Servidor",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10764307000112/compras/2026/321/arquivos/1#page=1"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Menor preço por item.",
+        "pagina_pdf": 2,
+        "trecho": "menor preço por item",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10764307000112/compras/2026/321/arquivos/1#page=2"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "09/12/2026 às 9h (horário de Brasília).",
+        "pagina_pdf": 1,
+        "trecho": "09/12/2026 às 9h",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10764307000112/compras/2026/321/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      },
+      "prazo": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      },
+      "restricoes": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Valor total com orçamento sigiloso.",
+        "pagina_pdf": 1,
+        "trecho": "Orçamento Sigiloso",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10764307000112/compras/2026/321/arquivos/1#page=1"
+      }
+    }
+  },
+  {
+    "identidade": "67360701000102-1-000016/2026",
+    "orgao_pncp": "CAMARA MUNICIPAL DE SAO MIGUEL ARCANJO",
+    "objeto_snapshot": "Notebook padrão administrativo\nComputador portátil (laptop) novo primeiro uso\nProcessador arquitetura x86-64 ou equivalente, mínimo 13.000 pontos no índice PassMark e de 3,000 pontos no Single Thread Rating, mínimo 8 núcleos e 12 threads\nMemória RAM 16 GB DDR5 expansível mínimo 32 GB\nArmazenamento SSD NVMe de 512 GB ou superior\nProcessamento gráfico integrado ao processador\nTela mínimo 14 polegadas resolução FULL HD (1920x1080)\nConectividade wi-fi, bluetooth 5.0, demais características no Edital",
+    "portal": "https://pncp.gov.br/app/editais/67360701000102/2026/16",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/67360701000102/compras/2026/16/arquivos/1",
+      "doc": 1,
+      "titulo": "EDITAL - Pregao Eletronico - Notebooks.pdf",
+      "publicado": "2026-11-25T11:57:40",
+      "sha256": "9e251b87f35cb397a52de4c5fd1c6f325f21afeebaaf0935688287ef46827cf7",
+      "n_paginas": 32
+    },
+    "consultado_em_utc": "2026-12-04T02:37:09.567408+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Notebook com mínimo de 16 GB de RAM DDR5, expansível a pelo menos 32 GB.",
+        "pagina_pdf": 28,
+        "trecho": "16 GB DDR5",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/67360701000102/compras/2026/16/arquivos/1#page=28"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Menor preço sobre o valor global do item.",
+        "pagina_pdf": 3,
+        "trecho": "valor global do item",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/67360701000102/compras/2026/16/arquivos/1#page=3"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "09/12/2026 às 10h00.",
+        "pagina_pdf": 1,
+        "trecho": "09 de dezembro de 2026",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/67360701000102/compras/2026/16/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Sede da Câmara Municipal de São Miguel Arcanjo, Rua Manoel Fogaça, 805.",
+        "pagina_pdf": 28,
+        "trecho": "Rua Manoel Fogaça, 805",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/67360701000102/compras/2026/16/arquivos/1#page=28"
+      },
+      "prazo": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "46189726000115-1-000075/2026",
+    "orgao_pncp": "MUNICIPIO DE ITAPUI",
+    "objeto_snapshot": "Registro de Preços para futura e eventual aquisição de computadores desktop, monitores, mini PCs NUC e notebooks",
+    "portal": "https://pncp.gov.br/app/editais/46189726000115/2026/75",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/46189726000115/compras/2026/75/arquivos/1",
+      "doc": 1,
+      "titulo": "pregao_eletronico_66_srp_2026_-_computadores_e_notebooksfina_17111000",
+      "publicado": "2026-11-25T08:20:43",
+      "sha256": "f60e37eaa83340c27167b53732f9e5de73aed017f84e37d53697df0ce1fcb834",
+      "n_paginas": 93
+    },
+    "consultado_em_utc": "2026-12-04T02:37:24.160780+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Registro de preços de desktops, monitores, mini PCs NUC e notebooks.",
+        "pagina_pdf": 1,
+        "trecho": "mini PCs NUC e notebooks",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/46189726000115/compras/2026/75/arquivos/1#page=1"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Menor preço por lote.",
+        "pagina_pdf": 1,
+        "trecho": "Menor Preço por Lote",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/46189726000115/compras/2026/75/arquivos/1#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "O documento previa término das propostas em 02/12 às 08h e disputa às 08h30. Prazo histórico.",
+        "pagina_pdf": 1,
+        "trecho": "02/12/2026, às 08:30",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/46189726000115/compras/2026/75/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Paço Municipal, setor de TI, Rua José Antonio, 535, Itapuí/SP.",
+        "pagina_pdf": 58,
+        "trecho": "Setor de Tecnologia da Informação",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/46189726000115/compras/2026/75/arquivos/1#page=58"
+      },
+      "prazo": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Até dez dias úteis a partir de ordem de compra ou nota de empenho.",
+        "pagina_pdf": 58,
+        "trecho": "10 (dez) dias úteis",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/46189726000115/compras/2026/75/arquivos/1#page=58"
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "10635424000186-1-000289/2026",
+    "orgao_pncp": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+    "objeto_snapshot": "CAM- Aquisição de computadores para atender as necessidades do Instituto Federal Catarinense Campus Camboriú.",
+    "portal": "https://pncp.gov.br/app/editais/10635424000186/2026/289",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/10635424000186/compras/2026/289/arquivos/1",
+      "doc": 1,
+      "titulo": "EDITAL  PARA PUBLIACAO.pdf",
+      "publicado": "2026-11-24T04:00:19",
+      "sha256": "fff65f021508299f04ae3cb97871b26c27b144d05f431445b0dddc73df527edc",
+      "n_paginas": 57
+    },
+    "consultado_em_utc": "2026-12-04T02:37:34.794677+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Exemplo de especificação no instrumento: mouse óptico USB com três botões e 1000 dpi mínimos.",
+        "pagina_pdf": 37,
+        "trecho": "resolução mínima de 1000dpi",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10635424000186/compras/2026/289/arquivos/1#page=37"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Maior desconto por item.",
+        "pagina_pdf": 1,
+        "trecho": "Maior desconto por item",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10635424000186/compras/2026/289/arquivos/1#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "04/12/2026 às 09h00 (horário de Brasília).",
+        "pagina_pdf": 1,
+        "trecho": "04/12/2026 às 09:00h",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10635424000186/compras/2026/289/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Instituto Federal Catarinense, campus Camboriú, Av. Joaquim Garcia, s/n.",
+        "pagina_pdf": 25,
+        "trecho": "Campus Camboriú",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10635424000186/compras/2026/289/arquivos/1#page=25"
+      },
+      "prazo": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "60 dias a partir do envio da nota de empenho, em remessa única; a minuta usa “recebimento”, conferir o marco com o órgão.",
+        "pagina_pdf": 25,
+        "trecho": "60 dias, contados do(a) envio",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/10635424000186/compras/2026/289/arquivos/1#page=25"
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "29507878000108-1-000034/2026",
+    "orgao_pncp": "COMISSAO DE VALORES MOBILIARIOS",
+    "objeto_snapshot": "Aquisição de 60 notebooks com GPU para utilização em atividades relacionadas à Inteligência Artificial e Análise de Dados.",
+    "portal": "https://pncp.gov.br/app/editais/29507878000108/2026/34",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/29507878000108/compras/2026/34/arquivos/1",
+      "doc": 1,
+      "titulo": "Edital DGOV.pdf",
+      "publicado": "2026-11-24T04:00:18",
+      "sha256": "8f58646fbff41389aea2cb89881653bc934e5ed869fb781cc733ae0cd97c9de9",
+      "n_paginas": 19
+    },
+    "consultado_em_utc": "2026-12-04T02:37:37.165249+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "60 notebooks com GPU, destinados a atividades de IA e análise de dados.",
+        "pagina_pdf": 1,
+        "trecho": "60 notebooks com GPU",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/29507878000108/compras/2026/34/arquivos/1#page=1"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Compra dividida em um único item.",
+        "pagina_pdf": 1,
+        "trecho": "em único item",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/29507878000108/compras/2026/34/arquivos/1#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "08/12/2026 às 10h00.",
+        "pagina_pdf": 1,
+        "trecho": "08/12/2026 Hora inicial: 10:00",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/29507878000108/compras/2026/34/arquivos/1#page=1"
+      },
+      "local": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      },
+      "prazo": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  },
+  {
+    "identidade": "17989386000109-1-000048/2026",
+    "orgao_pncp": "CONSORCIO PUBLICO INTERMUNICIPAL DE GESTAO DA AMUSEP - PROAMUSEP",
+    "objeto_snapshot": "Registro de preços para eventuais aquisições de equipamentos e itens de informática para atender as demandas do Consórcio PROAMUSEP.",
+    "portal": "https://pncp.gov.br/app/editais/17989386000109/2026/48",
+    "vigencia": "nao_verificada",
+    "documento": {
+      "url": "https://pncp.gov.br/api/pncp/v1/orgaos/17989386000109/compras/2026/48/arquivos/2",
+      "doc": 2,
+      "titulo": "06. PE 15.2026 INFORMATICA_EDITAL RETIFICADO.pdf",
+      "publicado": "2026-11-23T10:20:55",
+      "sha256": "396c6bba4757d9d6aa895362dcf945f570b8f61e8c765d8d3d01fed4a0b8cd21",
+      "n_paginas": 62
+    },
+    "consultado_em_utc": "2026-12-04T02:38:13.344765+00:00",
+    "campos": {
+      "objeto": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Item 15: mouse óptico com fio, uso profissional corporativo.",
+        "pagina_pdf": 24,
+        "trecho": "MOUSE ÓPTICO COM FIO",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/17989386000109/compras/2026/48/arquivos/2#page=24"
+      },
+      "disputa": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Menor preço por item.",
+        "pagina_pdf": 1,
+        "trecho": "MENOR PREÇO POR ITEM",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/17989386000109/compras/2026/48/arquivos/2#page=1"
+      },
+      "sessao": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "O edital retificado informa disputa a partir das 09h de 04/12/2026.",
+        "pagina_pdf": 1,
+        "trecho": "09h00min do 04/12/2026",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/17989386000109/compras/2026/48/arquivos/2#page=1"
+      },
+      "local": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "Sede do PROAMUSEP e/ou SAMU Regional Norte Novo, ambos em Maringá/PR.",
+        "pagina_pdf": 36,
+        "trecho": "SAMU Regional Norte Novo",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/17989386000109/compras/2026/48/arquivos/2#page=36"
+      },
+      "prazo": {
+        "estado": "confirmado_no_documento_consultado",
+        "resumo": "30 dias corridos do recebimento da Nota de Autorização de Despesa.",
+        "pagina_pdf": 34,
+        "trecho": "30 (trinta) dias corridos",
+        "url_pagina": "https://pncp.gov.br/api/pncp/v1/orgaos/17989386000109/compras/2026/48/arquivos/2#page=34"
+      },
+      "restricoes": {
+        "estado": "nao_confirmado",
+        "motivo": "Campo não confirmado na versão consultada; revisar anexos/retificações oficiais."
+      }
+    }
+  }
+]

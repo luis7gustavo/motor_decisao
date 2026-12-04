@@ -1,0 +1,2 @@
+# Piloto opcional de busca ML; o painel padrão não importa esses módulos.
+fastembed==0.7.4
