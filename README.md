@@ -47,7 +47,8 @@ O acervo do ambiente da equipe é maior que a amostra pública: a base do Atende
 
 - [Diagrama de funcionamento](docs/ARQUITETURA.md)
 - [Roteiro da demonstração](app/DEMO-P2.md) e [escopo da entrega](docs/ENTREGA-P2.md)
-- [Apresentação acadêmica (PDF)](docs/Sillo_Apresentacao_P2.pdf) e [PowerPoint](docs/Sillo_Apresentacao_P2.pptx). Os slides descrevem a frente acadêmica de triagem; o roteiro deste repositório é para a demonstração do painel.
+- **Slides atualizados para a banca:** [PDF](docs/Sillo_P2_Apresentacao_Atualizada.pdf) e [PowerPoint editável](docs/Sillo_P2_Apresentacao_Atualizada.pptx), com dados verificados, três casos, roteiro e acesso à demonstração.
+- [Versão acadêmica anterior: triagem e classificação (PDF)](docs/Sillo_Apresentacao_P2.pdf) e [PowerPoint](docs/Sillo_Apresentacao_P2.pptx). O painel e o classificador acadêmico são frentes complementares; as métricas não são intercambiáveis.
 - [Metodologia do Histórico](app/LEIA-HISTORICO.md) · [Acervo e evidências](app/LEIA-ACERVO.md) · [Laboratório de ML](app/LEIA-BUSCA-ML.md) · [Resultado do piloto de ML](app/RESULTADO-PILOTO-ML.md)
 - [Normalização multifonte](app/dados_multifonte/LEIA-ME.md) · [Coleta incremental do PNCP](app/coleta_pncp/LEIA-PNCP-INCREMENTAL.md)
 
