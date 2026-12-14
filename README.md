@@ -4,6 +4,15 @@ O Sillo ajuda pequenos fornecedores a decidir quais licitações vale a pena ana
 
 **Entrega P2 · Projeto Integrador II.** Aplicação de apoio à decisão humana. Não envia propostas, não confirma abertura ao vivo e não garante custo, margem ou viabilidade.
 
+## Um caso para ver em dois minutos
+
+Na Vitrine, compare dois itens de TI:
+
+1. **Mouse com referências CATMAT:** compare a referência de preço com o teto calculado pelo cenário. O teto indica quanto seria possível pagar *sob as premissas informadas*, não quanto um fornecedor realmente cobra.
+2. **Notebook com orçamento sigiloso:** sem referência suficiente, o painel não trata o preço como zero nem calcula um teto. A próxima ação é revisar o edital e buscar evidências antes de cotar.
+
+Comece pela [demonstração local](#rodar-a-demonstração), veja o [roteiro dos três casos](app/DEMO-P2.md) ou abra os [slides da demonstração](docs/Sillo_P2_Apresentacao_Atualizada.pdf).
+
 ## Rodar a demonstração
 
 Com Python 3.12 ou 3.13, execute na raiz do repositório. Se for baixar o código por Git, `git clone --depth 1 https://github.com/luis7gustavo/motor_decisao.git` evita baixar o histórico antigo.
